@@ -1,0 +1,12 @@
+streamlit==1.35.0
+google-genai==0.3.0
+google-cloud-firestore==2.16.0
+beautifulsoup4==4.12.3
+requests==2.32.2
+fpdf2==2.7.9
+fastapi==0.111.0
+uvicorn==0.30.1
+pydantic==2.7.2
+sse-starlette==2.1.0
+python-multipart==0.0.9
+python-dotenv==1.0.1
